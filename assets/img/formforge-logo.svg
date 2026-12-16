@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="FormForge logo">
+  <rect width="96" height="96" rx="24" fill="#1f6f54"/>
+  <circle cx="76" cy="20" r="18" fill="#dcefe5" opacity="0.35"/>
+  <text x="48" y="61" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="46" fill="#ffffff">FF</text>
+</svg>
